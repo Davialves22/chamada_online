@@ -1,0 +1,148 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.aluno {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin: 8px 0;
+  background: #f9f9f9;
+  border-radius: 6px;
+  flex-wrap: wrap;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.aluno span {
+  flex: 1 1 150px;
+  font-size: 16px;
+}
+
+button {
+  padding: 5px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  flex: 1 1 80px;
+  margin-top: 5px;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.presente {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.faltou {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.aluno.presenteAnimado {
+  background-color: #4CAF50;
+  transform: scale(1.05);
+}
+
+.aluno.faltouAnimado {
+  background-color: #e74c3c;
+  transform: scale(1.05);
+}
+
+.finalizar {
+  margin-top: 20px;
+  width: 100%;
+  background: #333;
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.finalizar:hover {
+  background: #555;
+  transform: scale(1.02);
+}
+
+#resultado {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f1f1f1;
+  border-radius: 8px;
+}
+
+#resultado h2 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+ul {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .aluno {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  button {
+    flex: 1 1 100%;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  .aluno span {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .finalizar {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
